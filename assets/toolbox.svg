@@ -50,10 +50,10 @@
     <text x="508" y="288" font-size="19" fill="#9a9aa2">工具</text>
   </g>
   <g class="chip" style="animation-delay:0.6s">
-    <rect x="223" y="318" width="414" height="90" rx="14" fill="#0d0d0f" stroke="#26262c"/>
-    <rect x="223" y="318" width="8" height="90" fill="#e60012"/>
-    <circle class="dot" cx="263" cy="363" r="7" fill="#e60012"/>
-    <text x="289" y="362" font-size="27" font-weight="700" fill="#f2f2f2">Orca</text>
-    <text x="289" y="390" font-size="19" fill="#9a9aa2">工具</text>
+    <rect x="12" y="318" width="836" height="90" rx="14" fill="#0d0d0f" stroke="#26262c"/>
+    <rect x="12" y="318" width="8" height="90" fill="#e60012"/>
+    <circle class="dot" cx="52" cy="363" r="7" fill="#e60012"/>
+    <text x="78" y="362" font-size="27" font-weight="700" fill="#f2f2f2">Orca</text>
+    <text x="78" y="390" font-size="19" fill="#9a9aa2">工具</text>
   </g>
 </svg>

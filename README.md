@@ -11,6 +11,8 @@
 
 ![AI 爱好者](https://img.shields.io/badge/AI-%E7%88%B1%E5%A5%BD%E8%80%85-e60012?style=flat-square)
 ![计算机网络技术在读](https://img.shields.io/badge/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E6%8A%80%E6%9C%AF-%E5%9C%A8%E8%AF%BB-0d0d0f?style=flat-square)
+<br>
+
 ![Windows 11](https://img.shields.io/badge/Windows-11-0d0d0f?style=flat-square&logo=windows&logoColor=white)
 ![8GB VRAM](https://img.shields.io/badge/8GB-VRAM-e60012?style=flat-square)
 
