@@ -56,11 +56,13 @@
 
 ## /// 项目
 
+**[前端 UI 动画预览库](https://github.com/MarchTri/ui-animation-library)** `原创` — 258 种动画效果 / 141 个 UI 组件 / 44 个现代模板，全部活预览、一键复制描述，单文件零依赖，工作时直接抄。
+
+
 | [LibreTV](https://github.com/MarchTri/LibreTV) `FORK` | [rea](https://github.com/MarchTri/rea) `FORK` |
 | :--- | :--- |
 | 在线视频聚合搜索与观看平台，前后端分离 Monorepo。Fork 自 [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)，在研究它的设计与实现。 | 面向逆向工程的 Agent 工具（TypeScript）。Fork 自 [morluto/rea](https://github.com/morluto/rea)，围观学习中。 |
 
-原创项目在路上，动画库先行。
 
 
 ## /// 数据
