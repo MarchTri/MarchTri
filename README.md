@@ -63,7 +63,7 @@
 ## 联系方式
 
 <p align="center">
-<a href="https://wpa.qq.com/msgrd?v=3&uin=2287590270&site=qq&menu=yes" title="QQ"><img src="./assets/contact-qq.svg" width="84" height="84" alt="QQ"></a> &nbsp; <a href="https://space.bilibili.com/1858198083" title="哔哩哔哩"><img src="./assets/contact-bilibili.svg" width="84" height="84" alt="哔哩哔哩"></a> &nbsp; <a href="https://x.com/edimogg" title="X"><img src="./assets/contact-x.svg" width="84" height="84" alt="X"></a> &nbsp; <a href="mailto:liw839271@gmail.com" title="Gmail"><img src="./assets/contact-gmail.svg" width="84" height="84" alt="Gmail"></a>
+<a href="https://wpa.qq.com/msgrd?v=3&uin=2287590270&site=qq&menu=yes" title="QQ"><img src="./assets/contact-qq.svg" width="64" height="64" alt="QQ"></a> &nbsp; <a href="https://space.bilibili.com/1858198083" title="哔哩哔哩"><img src="./assets/contact-bilibili.svg" width="64" height="64" alt="哔哩哔哩"></a> &nbsp; <a href="https://x.com/edimogg" title="X"><img src="./assets/contact-x.svg" width="64" height="64" alt="X"></a> &nbsp; <a href="mailto:liw839271@gmail.com" title="Gmail"><img src="./assets/contact-gmail.svg" width="64" height="64" alt="Gmail"></a>
 </p>
 
 ## 数据
