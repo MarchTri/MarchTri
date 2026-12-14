@@ -49,9 +49,9 @@
 ## 工具箱
 
 <table>
-<tr><td width="50%" align="center"><img src="https://api.iconify.design/logos/visual-studio-code.svg" width="40" height="40" alt="VS Code"><br><b>VS Code</b><br><sub>编辑器</sub></td><td width="50%" align="center"><img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757" width="40" height="40" alt="Claude"><br><b>Claude</b><br><sub>AI 助手</sub></td></tr>
-<tr><td width="50%" align="center"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="40" height="40" alt="ChatGPT"><br><b>ChatGPT</b><br><sub>AI 助手</sub></td><td width="50%" align="center"><img src="https://api.iconify.design/simple-icons/deepseek.svg?color=%234D6BFE" width="40" height="40" alt="DeepSeek Harness"><br><b>DeepSeek Harness</b><br><sub>Agent</sub></td></tr>
-<tr><td width="50%" align="center"><img src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%238E75B2" width="40" height="40" alt="Gemini AGY"><br><b>Gemini AGY</b><br><sub>Agent</sub></td><td width="50%" align="center"><img src="https://img.shields.io/badge/%CF%80-e60012?style=flat-square" height="40" alt="OhMyPi"><br><b>OhMyPi</b><br><sub>工具</sub></td></tr>
+<tr><td width="50%" align="center"><img src="https://api.iconify.design/logos/visual-studio-code.svg" width="40" height="40" alt="VS Code"><br><b>VS Code</b><br><sub>编辑器</sub></td><td width="50%" align="center"><img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757" width="40" height="40" alt="Claude"><br><b>Claude Code</b><br><sub>Agent</sub></td></tr>
+<tr><td width="50%" align="center"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="40" height="40" alt="ChatGPT"><br><b>Codex</b><br><sub>Agent</sub></td><td width="50%" align="center"><img src="https://api.iconify.design/simple-icons/deepseek.svg?color=%234D6BFE" width="40" height="40" alt="DeepSeek Harness"><br><b>DeepSeek Harness</b><br><sub>Agent</sub></td></tr>
+<tr><td width="50%" align="center"><img src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%238E75B2" width="40" height="40" alt="Gemini AGY"><br><b>Antigravity</b><br><sub>AGY · Agent</sub></td><td width="50%" align="center"><img src="https://img.shields.io/badge/%CF%80-e60012?style=flat-square" height="40" alt="OhMyPi"><br><b>OhMyPi</b><br><sub>工具</sub></td></tr>
 <tr><td colspan="2" align="center"><img src="https://img.shields.io/badge/Orca-0d0d0f?style=flat-square" height="40" alt="Orca"><br><b>Orca</b><br><sub>工具</sub></td></tr>
 </table>
 
@@ -67,11 +67,9 @@
 
 ## 联系方式
 
-<table>
-<tr><td width="50%" align="center"><a href="https://wpa.qq.com/msgrd?v=3&uin=2287590270&site=qq&menu=yes"><img src="https://api.iconify.design/simple-icons/tencentqq.svg?color=%2312B7F5" width="40" height="40" alt="QQ"><br><b>QQ</b><br><sub>2287590270</sub></a></td><td width="50%" align="center"><a href="https://space.bilibili.com/1858198083"><img src="https://api.iconify.design/simple-icons/bilibili.svg?color=%23FB7299" width="40" height="40" alt="哔哩哔哩"><br><b>哔哩哔哩</b><br><sub>UID 1858198083</sub></a></td></tr>
-<tr><td width="50%" align="center"><a href="https://x.com/edimogg"><img src="https://api.iconify.design/simple-icons/x.svg?color=%23e60012" width="40" height="40" alt="X"><br><b>X</b><br><sub>@edimogg</sub></a></td><td width="50%" align="center"><a href="https://t.me/WeiXi"><img src="https://api.iconify.design/simple-icons/telegram.svg?color=%2326A5E4" width="40" height="40" alt="Telegram"><br><b>Telegram</b><br><sub>@WeiXi</sub></a></td></tr>
-<tr><td width="50%" align="center"><img src="https://api.iconify.design/simple-icons/discord.svg?color=%235865F2" width="40" height="40" alt="Discord"><br><b>Discord</b><br><sub>weixi136</sub></td><td width="50%" align="center"><a href="mailto:liw839271@gmail.com"><img src="https://api.iconify.design/simple-icons/gmail.svg?color=%23EA4335" width="40" height="40" alt="Gmail"><br><b>Gmail</b><br><sub>liw839271@gmail.com</sub></a></td></tr>
-</table>
+<p align="center">
+<a href="https://wpa.qq.com/msgrd?v=3&uin=2287590270&site=qq&menu=yes" title="QQ"><img src="https://api.iconify.design/simple-icons/tencentqq.svg?color=%2312B7F5" width="52" height="52" alt="QQ"></a> &nbsp;&nbsp; <a href="https://space.bilibili.com/1858198083" title="哔哩哔哩"><img src="https://api.iconify.design/simple-icons/bilibili.svg?color=%23FB7299" width="52" height="52" alt="哔哩哔哩"></a> &nbsp;&nbsp; <a href="https://x.com/edimogg" title="X"><img src="https://api.iconify.design/simple-icons/x.svg?color=%23e60012" width="52" height="52" alt="X"></a> &nbsp;&nbsp; <a href="mailto:liw839271@gmail.com" title="Gmail"><img src="https://api.iconify.design/simple-icons/gmail.svg?color=%23EA4335" width="52" height="52" alt="Gmail"></a>
+</p>
 
 ## 数据
 
