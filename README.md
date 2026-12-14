@@ -5,12 +5,14 @@
   <img src="./imgs/banner.svg" alt="MarchTri — Motorsport Racing Division" width="100%">
 </picture>
 
+<br>
+
 <img src="./assets/typing.svg" alt="MarchTri 正在折腾的事" width="100%">
 
 ![AI 爱好者](https://img.shields.io/badge/AI-%E7%88%B1%E5%A5%BD%E8%80%85-e60012?style=flat-square)
 ![计算机网络技术在读](https://img.shields.io/badge/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E6%8A%80%E6%9C%AF-%E5%9C%A8%E8%AF%BB-0d0d0f?style=flat-square)
 ![Windows 11](https://img.shields.io/badge/Windows-11-0d0d0f?style=flat-square&logo=windows&logoColor=white)
-![Local AI](https://img.shields.io/badge/Local%20AI-8GB%20VRAM-e60012?style=flat-square)
+![8GB VRAM](https://img.shields.io/badge/8GB-VRAM-e60012?style=flat-square)
 
 </div>
 
@@ -33,12 +35,10 @@
 
 <img src="./assets/rpm.svg" alt="Now Tuning — 正在折腾" width="100%">
 
-| 方向 | 在做什么 | 状态 |
-| :--- | :--- | :--- |
-| 本地 AI | 小模型训练练手，本地部署开源大模型 | 进行中 |
-| Agent 工具 | 围观并试用开源 Agent，找顺手的 | 进行中 |
-| 前端 UI | 动画效果与组件预览库，持续扩充热门款 | 进行中 |
-| 英语 | 从零起步，目标是看懂英文技术资料 | 刚起步 |
+- **本地 AI** — 小模型训练练手，本地部署开源大模型 `进行中`
+- **Agent 工具** — 围观并试用开源 Agent，找顺手的 `进行中`
+- **前端 UI** — 动画效果与组件预览库，持续扩充热门款 `进行中`
+- **英语** — 从零起步，目标是看懂英文技术资料 `刚起步`
 
 ## /// 我的装备
 
@@ -46,22 +46,18 @@
 
 ## /// 工具箱
 
-<div align="center">
+<img src="./assets/toolbox.svg" alt="VS Code · Claude · ChatGPT · DeepSeek Harness · Gemini AGY · OhMyPi · Orca" width="100%">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,py,linux,docker,git,vscode&perline=8" alt="HTML CSS JavaScript Python Linux Docker Git VS Code">
-
-</div>
-
-> 常用与正在学的都在这儿了，熟练度参差不齐，主打一个真实。
+> 日常主力工具链：一个编辑器，加一排 AI 和 Agent 工具。
 
 ## /// 项目
 
 **[前端 UI 动画预览库](https://github.com/MarchTri/ui-animation-library)** `原创` — 258 种动画效果 / 141 个 UI 组件 / 44 个现代模板，全部活预览、一键复制描述，单文件零依赖，工作时直接抄。
 
 
-| [LibreTV](https://github.com/MarchTri/LibreTV) `FORK` | [rea](https://github.com/MarchTri/rea) `FORK` |
-| :--- | :--- |
-| 在线视频聚合搜索与观看平台，前后端分离 Monorepo。Fork 自 [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)，在研究它的设计与实现。 | 面向逆向工程的 Agent 工具（TypeScript）。Fork 自 [morluto/rea](https://github.com/morluto/rea)，围观学习中。 |
+**[LibreTV](https://github.com/MarchTri/LibreTV)** `FORK` — 在线视频聚合搜索与观看平台，前后端分离 Monorepo。Fork 自 [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)，在研究它的设计与实现。
+
+**[rea](https://github.com/MarchTri/rea)** `FORK` — 面向逆向工程的 Agent 工具（TypeScript）。Fork 自 [morluto/rea](https://github.com/morluto/rea)，围观学习中。
 
 
 
@@ -69,15 +65,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MarchTri&show_icons=true&hide_border=false&bg_color=0d0d0f&title_color=e60012&text_color=f2f2f2&icon_color=e60012&border_color=26262c" alt="MarchTri GitHub stats" width="49%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarchTri&layout=compact&hide_border=false&bg_color=0d0d0f&title_color=e60012&text_color=f2f2f2&border_color=26262c" alt="MarchTri top languages" width="49%">
+<img src="https://github-readme-stats.vercel.app/api?username=MarchTri&show_icons=true&hide_border=false&bg_color=0d0d0f&title_color=e60012&text_color=f2f2f2&icon_color=e60012&border_color=26262c" alt="MarchTri GitHub stats" width="100%">
 
-<img src="https://streak-stats.demolab.com?user=MarchTri&background=0d0d0f&border=26262c&stroke=e60012&ring=e60012&fire=e60012&currStreakNum=f2f2f2&sideNums=f2f2f2&currStreakLabel=e60012&sideLabels=9a9aa2&dates=9a9aa2" alt="MarchTri streak stats" width="70%">
+<img src="https://streak-stats.demolab.com?user=MarchTri&background=0d0d0f&border=26262c&stroke=e60012&ring=e60012&fire=e60012&currStreakNum=f2f2f2&sideNums=f2f2f2&currStreakLabel=e60012&sideLabels=9a9aa2&dates=9a9aa2" alt="MarchTri streak stats" width="100%">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarchTri/MarchTri/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/MarchTri/MarchTri/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/MarchTri/MarchTri/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%">
 
 </div>
 

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .chip { opacity: 0; animation: rise .6s ease-out both; }
+    @keyframes rise { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:none} }
+    .dot { animation: pulse 1.6s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.2} }
+  </style>
+  
+  <g class="chip" style="animation-delay:0.0s">
+    <rect x="12" y="12" width="414" height="90" rx="14" fill="#0d0d0f" stroke="#26262c"/>
+    <rect x="12" y="12" width="8" height="90" fill="#e60012"/>
+    <circle class="dot" cx="52" cy="57" r="7" fill="#e60012"/>
+    <text x="78" y="56" font-size="27" font-weight="700" fill="#f2f2f2">VS Code</text>
+    <text x="78" y="84" font-size="19" fill="#9a9aa2">编辑器</text>
+  </g>
+  <g class="chip" style="animation-delay:0.1s">
+    <rect x="442" y="12" width="414" height="90" rx="14" fill="#0d0d0f" stroke="#26262c"/>
+    <rect x="442" y="12" width="8" height="90" fill="#f2f2f2"/>
+    <circle class="dot" cx="482" cy="57" r="7" fill="#e60012"/>
+    <text x="508" y="56" font-size="27" font-weight="700" fill="#f2f2f2">Claude</text>
+    <text x="508" y="84" font-size="19" fill="#9a9aa2">AI 助手</text>
+  </g>
+  <g class="chip" style="animation-delay:0.2s">
+    <rect x="12" y="114" width="414" height="90" rx="14" fill="#0d0d0f" stroke="#26262c"/>
+    <rect x="12" y="114" width="8" height="90" fill="#e60012"/>
+    <circle class="dot" cx="52" cy="159" r="7" fill="#e60012"/>
+    <text x="78" y="158" font-size="27" font-weight="700" fill="#f2f2f2">ChatGPT</text>
+    <text x="78" y="186" font-size="19" fill="#9a9aa2">AI 助手</text>
+  </g>
+  <g class="chip" style="animation-delay:0.3s">
+    <rect x="442" y="114" width="414" height="90" rx="14" fill="#0d0d0f" stroke="#26262c"/>
+    <rect x="442" y="114" width="8" height="90" fill="#f2f2f2"/>
+    <circle class="dot" cx="482" cy="159" r="7" fill="#e60012"/>
+    <text x="508" y="158" font-size="27" font-weight="700" fill="#f2f2f2">DeepSeek Harness</text>
+    <text x="508" y="186" font-size="19" fill="#9a9aa2">Agent</text>
+  </g>
+  <g class="chip" style="animation-delay:0.4s">
+    <rect x="12" y="216" width="414" height="90" rx="14" fill="#0d0d0f" stroke="#26262c"/>
+    <rect x="12" y="216" width="8" height="90" fill="#e60012"/>
+    <circle class="dot" cx="52" cy="261" r="7" fill="#e60012"/>
+    <text x="78" y="260" font-size="27" font-weight="700" fill="#f2f2f2">Gemini AGY</text>
+    <text x="78" y="288" font-size="19" fill="#9a9aa2">Agent</text>
+  </g>
+  <g class="chip" style="animation-delay:0.5s">
+    <rect x="442" y="216" width="414" height="90" rx="14" fill="#0d0d0f" stroke="#26262c"/>
+    <rect x="442" y="216" width="8" height="90" fill="#f2f2f2"/>
+    <circle class="dot" cx="482" cy="261" r="7" fill="#e60012"/>
+    <text x="508" y="260" font-size="27" font-weight="700" fill="#f2f2f2">OhMyPi</text>
+    <text x="508" y="288" font-size="19" fill="#9a9aa2">工具</text>
+  </g>
+  <g class="chip" style="animation-delay:0.6s">
+    <rect x="223" y="318" width="414" height="90" rx="14" fill="#0d0d0f" stroke="#26262c"/>
+    <rect x="223" y="318" width="8" height="90" fill="#e60012"/>
+    <circle class="dot" cx="263" cy="363" r="7" fill="#e60012"/>
+    <text x="289" y="362" font-size="27" font-weight="700" fill="#f2f2f2">Orca</text>
+    <text x="289" y="390" font-size="19" fill="#9a9aa2">工具</text>
+  </g>
+</svg>

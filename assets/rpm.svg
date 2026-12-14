@@ -1,32 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="168" viewBox="0 0 860 168">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420">
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "PingFang SC", "Microsoft YaHei", sans-serif; }
-    .bar { transform-origin: left center; animation: rev 2.4s ease-out both; }
-    .b1 { animation-delay: .1s; } .b2 { animation-delay: .35s; } .b3 { animation-delay: .6s; }
-    @keyframes rev { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .bar { transform-origin: left center; animation: rev 2.2s ease-out both; }
+    .b1{animation-delay:.1s}.b2{animation-delay:.35s}.b3{animation-delay:.6s}
+    @keyframes rev { from{transform:scaleX(0)} to{transform:scaleX(1)} }
     .shine { animation: shine 2.8s linear infinite; }
-    @keyframes shine { from { transform: translateX(-160px) skewX(-24deg); } to { transform: translateX(760px) skewX(-24deg); } }
+    @keyframes shine { from{transform:translateX(-140px) skewX(-24deg)} to{transform:translateX(820px) skewX(-24deg)} }
   </style>
-  <rect width="860" height="168" rx="12" fill="#0d0d0f"/>
-  <text x="28" y="38" font-size="17" font-weight="700" letter-spacing="3" fill="#f2f2f2">NOW TUNING</text>
-  <text x="196" y="38" font-size="17" font-weight="700" fill="#e60012">///</text>
-  <text x="238" y="38" font-size="16" fill="#9a9aa2">正在折腾</text>
-
-  <text x="28" y="76" font-size="16" fill="#f2f2f2">Local AI</text>
-  <text x="168" y="76" font-size="14" fill="#9a9aa2">本地推理 · 小模型训练</text>
-  <rect x="470" y="62" width="362" height="14" rx="7" fill="#232328"/>
-  <g clip-path="url(#c1)"><rect class="bar b1" x="470" y="62" width="300" height="14" rx="7" fill="#e60012"/><rect class="shine" x="470" y="62" width="46" height="14" fill="#ffffff" opacity="0.35"/></g>
-  <clipPath id="c1"><rect x="470" y="62" width="300" height="14" rx="7"/></clipPath>
-
-  <text x="28" y="114" font-size="16" fill="#f2f2f2">Agent 工具</text>
-  <text x="168" y="114" font-size="14" fill="#9a9aa2">开源 Agent 围观与试用</text>
-  <rect x="470" y="100" width="362" height="14" rx="7" fill="#232328"/>
-  <g clip-path="url(#c2)"><rect class="bar b2" x="470" y="100" width="216" height="14" rx="7" fill="#f2f2f2"/><rect class="shine" x="470" y="100" width="46" height="14" fill="#e60012" opacity="0.45"/></g>
-  <clipPath id="c2"><rect x="470" y="100" width="216" height="14" rx="7"/></clipPath>
-
-  <text x="28" y="152" font-size="16" fill="#f2f2f2">Frontend</text>
-  <text x="168" y="152" font-size="14" fill="#9a9aa2">UI 动画 · 交互组件</text>
-  <rect x="470" y="138" width="362" height="14" rx="7" fill="#232328"/>
-  <g clip-path="url(#c3)"><rect class="bar b3" x="470" y="138" width="262" height="14" rx="7" fill="#e60012"/><rect class="shine" x="470" y="138" width="46" height="14" fill="#ffffff" opacity="0.35"/></g>
-  <clipPath id="c3"><rect x="470" y="138" width="262" height="14" rx="7"/></clipPath>
+  <rect width="860" height="420" rx="14" fill="#0d0d0f"/>
+  <text x="36" y="52" font-size="26" font-weight="700" letter-spacing="3" fill="#f2f2f2">NOW TUNING</text>
+  <text x="292" y="52" font-size="26" font-weight="700" fill="#e60012">///</text>
+  <text x="352" y="52" font-size="24" fill="#9a9aa2">正在折腾</text>
+  
+  <text x="36" y="96" font-size="27" font-weight="700" fill="#f2f2f2">Local AI</text>
+  <text x="824" y="96" font-size="21" fill="#9a9aa2" text-anchor="end">本地推理 · 小模型训练</text>
+  <rect x="36" y="112" width="788" height="26" rx="13" fill="#232328"/>
+  <g clip-path="url(#rc0)"><rect class="bar b1" x="36" y="112" width="654" height="26" rx="13" fill="#e60012"/><rect class="shine" x="36" y="112" width="60" height="26" fill="#ffffff" opacity="0.3"/></g>
+  <clipPath id="rc0"><rect x="36" y="112" width="654" height="26" rx="13"/></clipPath>
+  <text x="36" y="200" font-size="27" font-weight="700" fill="#f2f2f2">Agent 工具</text>
+  <text x="824" y="200" font-size="21" fill="#9a9aa2" text-anchor="end">开源 Agent 围观与试用</text>
+  <rect x="36" y="216" width="788" height="26" rx="13" fill="#232328"/>
+  <g clip-path="url(#rc1)"><rect class="bar b2" x="36" y="216" width="472" height="26" rx="13" fill="#f2f2f2"/><rect class="shine" x="36" y="216" width="60" height="26" fill="#ffffff" opacity="0.3"/></g>
+  <clipPath id="rc1"><rect x="36" y="216" width="472" height="26" rx="13"/></clipPath>
+  <text x="36" y="304" font-size="27" font-weight="700" fill="#f2f2f2">Frontend</text>
+  <text x="824" y="304" font-size="21" fill="#9a9aa2" text-anchor="end">UI 动画 · 交互组件</text>
+  <rect x="36" y="320" width="788" height="26" rx="13" fill="#232328"/>
+  <g clip-path="url(#rc2)"><rect class="bar b3" x="36" y="320" width="567" height="26" rx="13" fill="#e60012"/><rect class="shine" x="36" y="320" width="60" height="26" fill="#ffffff" opacity="0.3"/></g>
+  <clipPath id="rc2"><rect x="36" y="320" width="567" height="26" rx="13"/></clipPath>
 </svg>
