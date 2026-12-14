@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <style>.ring{animation:pulse 2.2s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}</style>
+  <rect x="6" y="6" width="148" height="148" rx="26" fill="#0d0d0f"/>
+  <rect class="ring" x="6" y="6" width="148" height="148" rx="26" fill="none" stroke="#e60012" stroke-width="5"/>
+  <polygon points="6,130 46,130 32,154 6,154" fill="#e60012"/>
+  <g transform="translate(44,44) scale(3)" fill="#f2f2f2"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64L12 9.548l6.545-4.91l1.528-1.145C21.69 2.28 24 3.434 24 5.457"/></g>
+</svg>
