@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="580" viewBox="0 0 860 580">
   <style>
-    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "PingFang SC", "Microsoft YaHei", sans-serif; }
-    .card { opacity: 0; animation: rise .7s ease-out both; }
+    text { font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; }
+    .card { opacity:0; animation: rise .7s ease-out both; }
     @keyframes rise { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:none} }
     .dot { animation: pulse 1.4s infinite; }
     @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.2} }
@@ -13,39 +13,59 @@
   </style>
   
   <g class="card" style="animation-delay:0.0s">
-    <rect x="2" y="2" width="856" height="184" rx="14" fill="#0d0d0f" stroke="#26262c"/>
-    <g transform="translate(0,8)"><rect x="56" y="34" width="160" height="92" rx="8" fill="#16181c" stroke="#3a3a42" stroke-width="3"/>
-    <text x="76" y="76" font-size="24" font-weight="700" fill="#f2f2f2">RTX 5060</text>
-    <g class="fan"><circle cx="182" cy="100" r="17" fill="none" stroke="#e60012" stroke-width="3"/><path d="M182 86 L188 100 L182 114 L176 100Z" fill="#e60012"/><path d="M168 100 L182 94 L196 100 L182 106Z" fill="#f2f2f2"/></g>
-    <polygon points="44,134 228,134 242,150 30,150" fill="#1d1d22" stroke="#3a3a42"/></g>
-    <text x="276" y="62" font-size="21" font-weight="700" fill="#e60012">/// 01</text>
-    <circle class="dot" cx="812" cy="54" r="7" fill="#e60012"/>
-    <text x="276" y="108" font-size="34" font-weight="700" fill="#f2f2f2">5060 笔记本</text>
-    <text x="276" y="146" font-size="22" fill="#9a9aa2">i7-14650HX · 24GB DDR5 · Windows 11</text>
-    <text x="276" y="176" font-size="20" fill="#6d6d76">RTX 5060 · 8GB GDDR7</text>
+    <rect x="2" y="2" width="856" height="184" rx="16" fill="#0d0d0f" stroke="#26262c"/>
+    <g transform="translate(0,6)"><rect x="48" y="26" width="176" height="104" rx="9" fill="#101014" stroke="#45454f" stroke-width="3"/>
+<rect x="58" y="36" width="156" height="84" rx="5" fill="#17171d"/>
+<circle cx="70" cy="47" r="4" fill="#e60012"/><circle cx="84" cy="47" r="4" fill="#f2f2f2"/><circle cx="98" cy="47" r="4" fill="#5a5a64"/>
+<rect x="66" y="60" width="52" height="7" rx="3" fill="#e60012"/><rect x="124" y="60" width="34" height="7" rx="3" fill="#8a8a94"/>
+<rect x="80" y="74" width="66" height="7" rx="3" fill="#d8d8de"/><rect x="152" y="74" width="26" height="7" rx="3" fill="#e60012"/>
+<rect x="80" y="88" width="40" height="7" rx="3" fill="#8a8a94"/><rect x="126" y="88" width="58" height="7" rx="3" fill="#d8d8de"/>
+<rect x="66" y="102" width="72" height="7" rx="3" fill="#5a5a64"/>
+<g class="fan"><circle cx="192" cy="102" r="14" fill="none" stroke="#e60012" stroke-width="3"/><path d="M192 90 L197 102 L192 114 L187 102Z" fill="#e60012"/><path d="M180 102 L192 97 L204 102 L192 107Z" fill="#f2f2f2"/></g>
+<polygon points="36,138 236,138 252,156 20,156" fill="#1d1d22" stroke="#45454f" stroke-width="2"/>
+<g fill="#33333b"><rect x="58" y="142" width="13" height="5" rx="2"/><rect x="76" y="142" width="13" height="5" rx="2"/><rect x="94" y="142" width="13" height="5" rx="2"/><rect x="112" y="142" width="13" height="5" rx="2"/><rect x="130" y="142" width="13" height="5" rx="2"/><rect x="148" y="142" width="13" height="5" rx="2"/><rect x="166" y="142" width="13" height="5" rx="2"/><rect x="184" y="142" width="13" height="5" rx="2"/><rect x="202" y="142" width="13" height="5" rx="2"/></g>
+<rect x="112" y="150" width="48" height="4" rx="2" fill="#e60012"/></g>
+    <text x="284" y="58" font-size="20" font-weight="700" fill="#e60012">01</text>
+    <circle class="dot" cx="812" cy="50" r="7" fill="#e60012"/>
+    <text x="284" y="106" font-size="35" font-weight="800" fill="#f2f2f2">5060 笔记本</text>
+    <text x="284" y="144" font-size="22" fill="#c9c9d1">i7-14650HX · 24GB DDR5 · Windows 11</text>
+    <text x="284" y="174" font-size="20" fill="#8a8a94">RTX 5060 · 8GB GDDR7</text>
   </g>
   <g class="card" style="animation-delay:0.2s">
-    <rect x="2" y="198" width="856" height="184" rx="14" fill="#0d0d0f" stroke="#26262c"/>
-    <g transform="translate(0,204)"><rect x="52" y="30" width="168" height="118" rx="10" fill="#16181c" stroke="#3a3a42" stroke-width="3"/>
-    <circle cx="176" cy="66" r="30" fill="#e60012"/>
-    <path d="M52 122 Q104 84 148 108 T220 96 L220 148 L52 148Z" fill="#f2f2f2" opacity=".14"/>
-    <rect x="52" y="141" width="168" height="7" fill="#e60012"/></g>
-    <text x="276" y="258" font-size="21" font-weight="700" fill="#e60012">/// 02</text>
-    <circle class="dot" cx="812" cy="250" r="7" fill="#e60012"/>
-    <text x="276" y="304" font-size="34" font-weight="700" fill="#f2f2f2">Xiaomi Pad 7 Pro</text>
-    <text x="276" y="342" font-size="22" fill="#9a9aa2">骁龙 8s Gen 3 · 144Hz 大屏</text>
-    <text x="276" y="372" font-size="20" fill="#6d6d76">影音 · 阅读 · 折腾</text>
+    <rect x="2" y="198" width="856" height="184" rx="16" fill="#0d0d0f" stroke="#26262c"/>
+    <g transform="translate(0,202)"><rect x="44" y="24" width="184" height="128" rx="12" fill="#101014" stroke="#45454f" stroke-width="3"/>
+<clipPath id="tabclip"><rect x="52" y="32" width="168" height="112" rx="8"/></clipPath>
+<g clip-path="url(#tabclip)">
+<rect x="52" y="32" width="168" height="112" fill="#1a0b0e"/>
+<circle cx="178" cy="66" r="34" fill="#e60012"/>
+<path d="M52 118 L104 74 L140 104 L172 82 L220 116 L220 144 L52 144Z" fill="#26262e"/>
+<path d="M52 132 L96 100 L132 124 L168 104 L220 130 L220 144 L52 144Z" fill="#101014"/>
+<g><rect x="66" y="122" width="16" height="16" rx="4" fill="#e60012"/><rect x="90" y="122" width="16" height="16" rx="4" fill="#f2f2f2"/><rect x="114" y="122" width="16" height="16" rx="4" fill="#5a5a64"/><rect x="138" y="122" width="16" height="16" rx="4" fill="#e60012"/></g>
+</g>
+<circle cx="136" cy="28" r="2.5" fill="#8a8a94"/></g>
+    <text x="284" y="254" font-size="20" font-weight="700" fill="#e60012">02</text>
+    <circle class="dot" cx="812" cy="246" r="7" fill="#e60012"/>
+    <text x="284" y="302" font-size="35" font-weight="800" fill="#f2f2f2">Xiaomi Pad 7 Pro</text>
+    <text x="284" y="340" font-size="22" fill="#c9c9d1">骁龙 8s Gen 3 · 144Hz 大屏</text>
+    <text x="284" y="370" font-size="20" fill="#8a8a94">影音 · 阅读 · 折腾</text>
   </g>
   <g class="card" style="animation-delay:0.4s">
-    <rect x="2" y="394" width="856" height="184" rx="14" fill="#0d0d0f" stroke="#26262c"/>
-    <g transform="translate(0,400)"><rect x="96" y="22" width="80" height="140" rx="14" fill="#16181c" stroke="#3a3a42" stroke-width="3"/>
-    <circle cx="136" cy="38" r="5" fill="#0d0d0f" stroke="#9a9aa2" stroke-width="2"/>
-    <text x="136" y="84" font-size="24" font-weight="700" fill="#f2f2f2" text-anchor="middle">K100</text>
-    <g><rect class="eq e1" x="108" y="118" width="10" height="28" rx="3" fill="#e60012"/><rect class="eq e2" x="124" y="106" width="10" height="40" rx="3" fill="#f2f2f2"/><rect class="eq e3" x="140" y="112" width="10" height="34" rx="3" fill="#e60012"/><rect class="eq e4" x="156" y="98" width="10" height="48" rx="3" fill="#f2f2f2"/></g></g>
-    <text x="276" y="454" font-size="21" font-weight="700" fill="#e60012">/// 03</text>
-    <circle class="dot" cx="812" cy="446" r="7" fill="#e60012"/>
-    <text x="276" y="500" font-size="34" font-weight="700" fill="#f2f2f2">REDMI K100 Pro Max</text>
-    <text x="276" y="538" font-size="22" fill="#9a9aa2">主力手机 · 随身终端</text>
-    <text x="276" y="568" font-size="20" fill="#6d6d76">日常 · 拍照 · 刷机预备役</text>
+    <rect x="2" y="394" width="856" height="184" rx="16" fill="#0d0d0f" stroke="#26262c"/>
+    <g transform="translate(0,398)"><rect x="92" y="16" width="88" height="148" rx="16" fill="#101014" stroke="#45454f" stroke-width="3"/>
+<clipPath id="phclip"><rect x="99" y="23" width="74" height="134" rx="12"/></clipPath>
+<g clip-path="url(#phclip)">
+<rect x="99" y="23" width="74" height="134" fill="#1a0b0e"/>
+<circle cx="156" cy="52" r="24" fill="#e60012"/>
+<path d="M99 128 L128 96 L148 116 L173 100 L173 157 L99 157Z" fill="#101014"/>
+</g>
+<rect x="106" y="30" width="34" height="34" rx="10" fill="#26262e" stroke="#45454f"/>
+<circle cx="117" cy="41" r="6" fill="#0d0d0f" stroke="#8a8a94" stroke-width="2"/><circle cx="130" cy="53" r="6" fill="#0d0d0f" stroke="#8a8a94" stroke-width="2"/>
+<text x="136" y="104" font-size="21" font-weight="800" fill="#f2f2f2" text-anchor="middle">K100</text>
+<g><rect class="eq e1" x="112" y="128" width="9" height="22" rx="3" fill="#e60012"/><rect class="eq e2" x="126" y="118" width="9" height="32" rx="3" fill="#f2f2f2"/><rect class="eq e3" x="140" y="124" width="9" height="26" rx="3" fill="#e60012"/><rect class="eq e4" x="154" y="112" width="9" height="38" rx="3" fill="#f2f2f2"/></g></g>
+    <text x="284" y="450" font-size="20" font-weight="700" fill="#e60012">03</text>
+    <circle class="dot" cx="812" cy="442" r="7" fill="#e60012"/>
+    <text x="284" y="498" font-size="35" font-weight="800" fill="#f2f2f2">REDMI K100 Pro Max</text>
+    <text x="284" y="536" font-size="22" fill="#c9c9d1">主力手机 · 随身终端</text>
+    <text x="284" y="566" font-size="20" fill="#8a8a94">日常 · 拍照</text>
   </g>
 </svg>

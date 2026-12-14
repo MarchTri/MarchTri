@@ -18,7 +18,7 @@
 
 </div>
 
-## /// 你好，我是 MarchTri
+## 你好，我是 MarchTri
 
 计算机网络技术专业在读，**AI 爱好者**。日常高强度围观开源模型和 Agent 工具，
 有机会就亲自上手试——在 8GB 显存里塞大模型、拿 64M 小模型练训练、把好看的 UI 动画一个个复刻出来。
@@ -33,7 +33,7 @@
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
-## /// 正在折腾
+## 正在折腾
 
 <img src="./assets/rpm.svg" alt="Now Tuning — 正在折腾" width="100%">
 
@@ -42,52 +42,45 @@
 - **前端 UI** — 动画效果与组件预览库，持续扩充热门款 `进行中`
 - **英语** — 从零起步，目标是看懂英文技术资料 `刚起步`
 
-## /// 我的装备
+## 我的装备
 
 <img src="./assets/gear.svg" alt="5060 笔记本 · Xiaomi Pad 7 Pro · REDMI K100 Pro Max" width="100%">
 
-## /// 工具箱
+## 工具箱
 
-<img src="./assets/toolbox.svg" alt="VS Code · Claude · ChatGPT · DeepSeek Harness · Gemini AGY · OhMyPi · Orca" width="100%">
+<table>
+<tr><td width="50%"><img src="https://skillicons.dev/icons?i=vscode" width="56" alt="VS Code"> <b>VS Code</b><br><sub>编辑器</sub></td><td width="50%"><img src="https://skillicons.dev/icons?i=claude" width="56" alt="Claude"> <b>Claude</b><br><sub>AI 助手</sub></td></tr>
+<tr><td width="50%"><img src="https://skillicons.dev/icons?i=chatgpt" width="56" alt="ChatGPT"> <b>ChatGPT</b><br><sub>AI 助手</sub></td><td width="50%"><img src="https://skillicons.dev/icons?i=deepseek" width="56" alt="DeepSeek Harness"> <b>DeepSeek Harness</b><br><sub>Agent</sub></td></tr>
+<tr><td width="50%"><img src="https://skillicons.dev/icons?i=gemini" width="56" alt="Gemini AGY"> <b>Gemini AGY</b><br><sub>Agent</sub></td><td width="50%"><img src="https://img.shields.io/badge/%CF%80-0d0d0f?style=flat-square" height="56" alt="OhMyPi"> <b>OhMyPi</b><br><sub>工具</sub></td></tr>
+<tr><td colspan="2"><img src="https://img.shields.io/badge/Orca-e60012?style=flat-square" height="56" alt="Orca"> <b>Orca</b><br><sub>工具</sub></td></tr>
+</table>
 
 > 日常主力工具链：一个编辑器，加一排 AI 和 Agent 工具。
 
-## /// 项目
+## 项目
 
-**[前端 UI 动画预览库](https://github.com/MarchTri/ui-animation-library)** `原创` — 258 种动画效果 / 141 个 UI 组件 / 44 个现代模板，全部活预览、一键复制描述，单文件零依赖，工作时直接抄。
+<a href="https://github.com/MarchTri/ui-animation-library"><img src="./assets/project-ui.svg" alt="前端 UI 动画预览库" width="100%"></a>
 
+<a href="https://github.com/MarchTri/LibreTV"><img src="./assets/project-libretv.svg" alt="LibreTV" width="100%"></a>
 
-**[LibreTV](https://github.com/MarchTri/LibreTV)** `FORK` — 在线视频聚合搜索与观看平台，前后端分离 Monorepo。Fork 自 [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)，在研究它的设计与实现。
+<a href="https://github.com/MarchTri/rea"><img src="./assets/project-rea.svg" alt="rea" width="100%"></a>
 
-**[rea](https://github.com/MarchTri/rea)** `FORK` — 面向逆向工程的 Agent 工具（TypeScript）。Fork 自 [morluto/rea](https://github.com/morluto/rea)，围观学习中。
-
-
-
-## /// 数据
+## 数据
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MarchTri&show_icons=true&hide_border=false&bg_color=0d0d0f&title_color=e60012&text_color=f2f2f2&icon_color=e60012&border_color=26262c" alt="MarchTri GitHub stats" width="100%">
+<img src="https://github-readme-stats.vercel.app/api?username=MarchTri&show_icons=true&locale=cn&hide_border=false&bg_color=0d0d0f&title_color=e60012&text_color=f2f2f2&icon_color=e60012&border_color=26262c" alt="MarchTri GitHub stats" width="100%">
 
-<img src="https://streak-stats.demolab.com?user=MarchTri&background=0d0d0f&border=26262c&stroke=e60012&ring=e60012&fire=e60012&currStreakNum=f2f2f2&sideNums=f2f2f2&currStreakLabel=e60012&sideLabels=9a9aa2&dates=9a9aa2" alt="MarchTri streak stats" width="100%">
+<img src="https://streak-stats.demolab.com?user=MarchTri&locale=zh_Hans&background=0d0d0f&border=26262c&stroke=e60012&ring=e60012&fire=e60012&currStreakNum=f2f2f2&sideNums=f2f2f2&currStreakLabel=e60012&sideLabels=9a9aa2&dates=9a9aa2" alt="MarchTri streak stats" width="100%">
 
-<img src="https://raw.githubusercontent.com/MarchTri/MarchTri/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarchTri/MarchTri/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/MarchTri/MarchTri/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%">
+</picture>
 
 </div>
 
-<details>
-<summary><b>/// 展开：关于这个主页</b></summary>
-
-<br>
-
-- 横幅是二次元赛车风插画，黑白红是本命配色；深色模式下会自动切换成黑底反色版
-- 动态效果（打字机、转速条、装备卡、跑马灯、斜纹分隔线）都是手写动画 SVG——GitHub README 不让跑 JS，这是上限了
-- 装备卡里的风扇会转、平板有扫光、手机有均衡器，都是 SVG 动画
-- 折叠区用的是原生 `<details>`，点开才展开，不占版面
-
-</details>
-
-<img src="./assets/marquee.svg" alt="MarchTri /// Motorsport Racing Division" width="100%">
+<img src="./assets/marquee.svg" alt="MarchTri · Motorsport Racing Division" width="100%">
 
 <div align="center">
 

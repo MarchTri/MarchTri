@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="196" viewBox="0 0 860 196">
+  <style>
+    text { font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; }
+    .card { opacity:0; animation: rise .6s ease-out both; }
+    @keyframes rise { from{opacity:0;transform:translateY(14px)} to{opacity:1;transform:none} }
+    .arrow { animation: nudge 1.6s ease-in-out infinite; }
+    @keyframes nudge { 0%,100%{transform:translateX(0)} 50%{transform:translateX(8px)} }
+  </style>
+  <g class="card">
+    <rect x="2" y="2" width="856" height="192" rx="16" fill="#0d0d0f" stroke="#26262c"/>
+    <rect x="2" y="2" width="10" height="192" fill="#e60012"/>
+    <text x="44" y="70" font-size="36" font-weight="800" fill="#f2f2f2">LibreTV</text>
+    <rect x="326" y="38" width="116" height="36" rx="18" fill="#e60012"/>
+    <text x="384" y="63" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">FORK</text>
+    <text x="44" y="118" font-size="23" fill="#c9c9d1">在线视频聚合搜索与观看平台，研究设计与实现</text>
+    <text x="44" y="160" font-size="20" fill="#8a8a94">Next.js · React · TypeScript</text>
+    <g class="arrow"><text x="792" y="118" font-size="44" font-weight="700" fill="#e60012">→</text></g>
+  </g>
+</svg>
