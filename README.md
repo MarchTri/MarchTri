@@ -1,67 +1,100 @@
 <div align="center">
-  <img src="./imgs/1.jpg" alt="MarchTri — Motorsport / Racing Division" width="100%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./imgs/banner-dark.svg">
+  <img src="./imgs/banner.svg" alt="MarchTri — Motorsport Racing Division" width="100%">
+</picture>
+
+<img src="./assets/typing.svg" alt="MarchTri 正在折腾的事" width="100%">
+
+![AI 爱好者](https://img.shields.io/badge/AI-%E7%88%B1%E5%A5%BD%E8%80%85-e60012?style=flat-square)
+![计算机网络技术在读](https://img.shields.io/badge/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E6%8A%80%E6%9C%AF-%E5%9C%A8%E8%AF%BB-0d0d0f?style=flat-square)
+![Windows 11](https://img.shields.io/badge/Windows-11-0d0d0f?style=flat-square&logo=windows&logoColor=white)
+![Local AI](https://img.shields.io/badge/Local%20AI-8GB%20VRAM-e60012?style=flat-square)
+
 </div>
 
-<br>
+## /// 你好，我是 MarchTri
 
-### /// MARCHTRI
-<sub>MOTORSPORT · RACING DIVISION</sub>
+计算机网络技术专业在读，**AI 爱好者**。日常高强度围观开源模型和 Agent 工具，
+有机会就亲自上手试——在 8GB 显存里塞大模型、拿 64M 小模型练训练、把好看的 UI 动画一个个复刻出来。
+折腾不一定有结果，但过程本身就够有意思。
 
-公开仓库索引。以下按仓库现状整理：来源、技术栈与入口。
+- **AI** — 本地推理与小模型训练，8GB 显存是硬约束，也是乐趣所在；开源 Agent 工具来者不拒，先试为敬
+- **前端** — 收集和复刻 UI 动画与交互组件，工作时能直接抄的那种
+- **系统** — 折腾过 Hackintosh（RTX 5060 笔记本跑 macOS），现已回归 Windows 11，专心搞 AI 和前端
+- **其他** — 二次元、赛车美学、黑白红配色，这个主页就是证据
 
----
+> 显存不够，热情来凑。
 
-## /// 01 · 精选项目
+<img src="./assets/divider.svg" alt="" width="100%">
 
-### LibreTV `FORK`
+## /// 正在折腾
 
-**免费在线视频聚合搜索与观看平台** · 前后端分离 Monorepo
+<img src="./assets/rpm.svg" alt="Now Tuning — 正在折腾" width="100%">
 
-- **来源**：Fork 自 [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)，上游项目，非本人原创。
-- **副本**：[MarchTri/LibreTV](https://github.com/MarchTri/LibreTV) · `main` · 含本账号提交，见[提交记录](https://github.com/MarchTri/LibreTV/commits/main)。
-- **许可**：[AGPL-3.0-or-later](https://github.com/MarchTri/LibreTV/blob/main/LICENSE)。
+| 方向 | 在做什么 | 状态 |
+| :--- | :--- | :--- |
+| 本地 AI | 小模型训练练手，本地部署开源大模型 | 进行中 |
+| Agent 工具 | 围观并试用开源 Agent，找顺手的 | 进行中 |
+| 前端 UI | 动画效果与组件预览库，持续扩充热门款 | 进行中 |
+| 英语 | 从零起步，目标是看懂英文技术资料 | 刚起步 |
 
-> 上游与本 Fork 的成果、版权归各自作者；本页不把该项目的功能或技术栈写作个人经历。
+## /// 我的装备
 
-**其他 Fork**：[rea](https://github.com/MarchTri/rea) — 面向逆向工程的 Agent 工具（TypeScript），Fork 自 [morluto/rea](https://github.com/morluto/rea)。
+<img src="./assets/gear.svg" alt="5060 笔记本 · Xiaomi Pad 7 Pro · REDMI K100 Pro Max" width="100%">
 
----
-
-## /// 02 · 技术信息
-
-> 下列技术属于 **LibreTV 项目本身**，依据其 `package.json` 与目录结构整理，不代表个人能力。
-
-- **前端**：Next.js 15（App Router）· React 19 · TypeScript · Tailwind CSS · framer-motion
-- **接口**：Hono（`@hono/node-server`），路由位于 `apps/api/src/routes`
-- **状态 / 数据**：Zustand · TanStack Query · Dexie（IndexedDB）
-- **播放**：ArtPlayer 5 · hls.js · mpegts.js
-- **工程**：npm workspaces Monorepo · Vitest · ESLint
-
----
-
-## /// 03 · 项目入口
-
-**LibreTV**
-
-- 项目说明 → [README](https://github.com/MarchTri/LibreTV/blob/main/README.md)
-- 设计规范 → [DESIGN.md](https://github.com/MarchTri/LibreTV/blob/main/DESIGN.md)
-- 视觉稿索引 → [docs/function/README.md](https://github.com/MarchTri/LibreTV/blob/main/docs/function/README.md)
-- 设计稿目录 → [docs/design](https://github.com/MarchTri/LibreTV/tree/main/docs/design)
-- 前端源码 → [apps/web/src](https://github.com/MarchTri/LibreTV/tree/main/apps/web/src)
-- 后端路由 → [apps/api/src/routes](https://github.com/MarchTri/LibreTV/tree/main/apps/api/src/routes)
-- 共享包 → [packages/shared/src](https://github.com/MarchTri/LibreTV/tree/main/packages/shared/src)
-
-**其他**
-
-- rea → [MarchTri/rea](https://github.com/MarchTri/rea) · [morluto/rea](https://github.com/morluto/rea)
-- 本页 → [github.com/MarchTri](https://github.com/MarchTri)
-
----
+## /// 工具箱
 
 <div align="center">
 
-`///` MARCHTRI · MOTORSPORT RACING DIVISION
+<img src="https://skillicons.dev/icons?i=html,css,js,py,linux,docker,git,vscode&perline=8" alt="HTML CSS JavaScript Python Linux Docker Git VS Code">
 
-<sub>项目均标注来源；Fork 的成果归上游与各自贡献者。</sub>
+</div>
+
+> 常用与正在学的都在这儿了，熟练度参差不齐，主打一个真实。
+
+## /// 项目
+
+| [LibreTV](https://github.com/MarchTri/LibreTV) `FORK` | [rea](https://github.com/MarchTri/rea) `FORK` |
+| :--- | :--- |
+| 在线视频聚合搜索与观看平台，前后端分离 Monorepo。Fork 自 [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)，在研究它的设计与实现。 | 面向逆向工程的 Agent 工具（TypeScript）。Fork 自 [morluto/rea](https://github.com/morluto/rea)，围观学习中。 |
+
+原创项目在路上，动画库先行。
+
+
+## /// 数据
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=MarchTri&show_icons=true&hide_border=false&bg_color=0d0d0f&title_color=e60012&text_color=f2f2f2&icon_color=e60012&border_color=26262c" alt="MarchTri GitHub stats" width="49%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarchTri&layout=compact&hide_border=false&bg_color=0d0d0f&title_color=e60012&text_color=f2f2f2&border_color=26262c" alt="MarchTri top languages" width="49%">
+
+<img src="https://streak-stats.demolab.com?user=MarchTri&background=0d0d0f&border=26262c&stroke=e60012&ring=e60012&fire=e60012&currStreakNum=f2f2f2&sideNums=f2f2f2&currStreakLabel=e60012&sideLabels=9a9aa2&dates=9a9aa2" alt="MarchTri streak stats" width="70%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarchTri/MarchTri/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/MarchTri/MarchTri/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%">
+</picture>
+
+</div>
+
+<details>
+<summary><b>/// 展开：关于这个主页</b></summary>
+
+<br>
+
+- 横幅是二次元赛车风插画，黑白红是本命配色；深色模式下会自动切换成黑底反色版
+- 动态效果（打字机、转速条、装备卡、跑马灯、斜纹分隔线）都是手写动画 SVG——GitHub README 不让跑 JS，这是上限了
+- 装备卡里的风扇会转、平板有扫光、手机有均衡器，都是 SVG 动画
+- 折叠区用的是原生 `<details>`，点开才展开，不占版面
+
+</details>
+
+<img src="./assets/marquee.svg" alt="MarchTri /// Motorsport Racing Division" width="100%">
+
+<div align="center">
+
+<sub>MarchTri · 折腾不停，更新随缘</sub>
 
 </div>

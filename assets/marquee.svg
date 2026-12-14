@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="40" viewBox="0 0 860 40">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 4px; }
+    .track { animation: scroll 14s linear infinite; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-620px); } }
+  </style>
+  <rect width="860" height="40" rx="8" fill="#0d0d0f"/>
+  <g class="track">
+    <text x="0" y="27" fill="#f2f2f2">MARCHTRI <tspan fill="#e60012">///</tspan> MOTORSPORT RACING DIVISION <tspan fill="#e60012">///</tspan> </text>
+    <text x="620" y="27" fill="#f2f2f2">MARCHTRI <tspan fill="#e60012">///</tspan> MOTORSPORT RACING DIVISION <tspan fill="#e60012">///</tspan> </text>
+    <text x="1240" y="27" fill="#f2f2f2">MARCHTRI <tspan fill="#e60012">///</tspan> MOTORSPORT RACING DIVISION <tspan fill="#e60012">///</tspan> </text>
+  </g>
+</svg>

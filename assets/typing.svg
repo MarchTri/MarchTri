@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="64" viewBox="0 0 860 64">
+  <style>
+    .line { opacity: 0; animation: cycle 16s infinite; }
+    .l1 { animation-delay: 0s; } .l2 { animation-delay: 4s; }
+    .l3 { animation-delay: 8s; } .l4 { animation-delay: 12s; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(8px); }
+      4% { opacity: 1; transform: translateY(0); }
+      21% { opacity: 1; transform: translateY(0); }
+      25% { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; }
+    }
+    .dot { animation: pulse 1.2s infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  </style>
+  <rect width="860" height="64" rx="10" fill="#0d0d0f"/>
+  <rect width="6" height="64" fill="#e60012"/>
+  <circle class="dot" cx="34" cy="32" r="6" fill="#e60012"/>
+  <text x="56" y="41" font-size="22" font-weight="700" fill="#e60012">&gt;</text>
+  <g font-size="21" fill="#f2f2f2">
+    <text class="line l1" x="86" y="41">AI 爱好者，围观开源模型与 Agent</text>
+    <text class="line l2" x="86" y="41">本地跑大模型，8GB 显存也要榨干</text>
+    <text class="line l3" x="86" y="41">收集前端 UI 动画，工作时直接抄</text>
+    <text class="line l4" x="86" y="41">小模型训练练手，从 64M 开始</text>
+  </g>
+  <text x="790" y="41" font-size="18" font-weight="700" fill="#e60012">///</text>
+</svg>
