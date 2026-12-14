@@ -49,10 +49,10 @@
 ## 工具箱
 
 <table>
-<tr><td width="50%"><img src="https://skillicons.dev/icons?i=vscode" width="56" alt="VS Code"> <b>VS Code</b><br><sub>编辑器</sub></td><td width="50%"><img src="https://skillicons.dev/icons?i=claude" width="56" alt="Claude"> <b>Claude</b><br><sub>AI 助手</sub></td></tr>
-<tr><td width="50%"><img src="https://skillicons.dev/icons?i=chatgpt" width="56" alt="ChatGPT"> <b>ChatGPT</b><br><sub>AI 助手</sub></td><td width="50%"><img src="https://skillicons.dev/icons?i=deepseek" width="56" alt="DeepSeek Harness"> <b>DeepSeek Harness</b><br><sub>Agent</sub></td></tr>
-<tr><td width="50%"><img src="https://skillicons.dev/icons?i=gemini" width="56" alt="Gemini AGY"> <b>Gemini AGY</b><br><sub>Agent</sub></td><td width="50%"><img src="https://img.shields.io/badge/%CF%80-0d0d0f?style=flat-square" height="56" alt="OhMyPi"> <b>OhMyPi</b><br><sub>工具</sub></td></tr>
-<tr><td colspan="2"><img src="https://img.shields.io/badge/Orca-e60012?style=flat-square" height="56" alt="Orca"> <b>Orca</b><br><sub>工具</sub></td></tr>
+<tr><td width="50%"><img src="https://api.iconify.design/logos/visual-studio-code.svg" width="44" height="44" alt="VS Code"> <b>VS Code</b> <sub>编辑器</sub></td><td width="50%"><img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757" width="44" height="44" alt="Claude"> <b>Claude</b> <sub>AI 助手</sub></td></tr>
+<tr><td width="50%"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="44" height="44" alt="ChatGPT"> <b>ChatGPT</b> <sub>AI 助手</sub></td><td width="50%"><img src="https://api.iconify.design/simple-icons/deepseek.svg?color=%234D6BFE" width="44" height="44" alt="DeepSeek Harness"> <b>DeepSeek Harness</b> <sub>Agent</sub></td></tr>
+<tr><td width="50%"><img src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%238E75B2" width="44" height="44" alt="Gemini AGY"> <b>Gemini AGY</b> <sub>Agent</sub></td><td width="50%"><img src="https://img.shields.io/badge/%CF%80-e60012?style=flat-square" height="44" alt="OhMyPi"> <b>OhMyPi</b> <sub>工具</sub></td></tr>
+<tr><td colspan="2"><img src="https://img.shields.io/badge/Orca-0d0d0f?style=flat-square" height="44" alt="Orca"> <b>Orca</b> <sub>工具</sub></td></tr>
 </table>
 
 > 日常主力工具链：一个编辑器，加一排 AI 和 Agent 工具。
