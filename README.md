@@ -65,6 +65,14 @@
 
 <a href="https://github.com/MarchTri/rea"><img src="./assets/project-rea.svg" alt="rea" width="100%"></a>
 
+## 联系方式
+
+| | |
+| :---: | :---: |
+| <a href="https://wpa.qq.com/msgrd?v=3&uin=2287590270&site=qq&menu=yes"><img src="https://api.iconify.design/simple-icons/tencentqq.svg?color=%2312B7F5" width="40" height="40" alt="QQ"><br><b>QQ</b><br><sub>2287590270</sub></a> | <a href="https://space.bilibili.com/1858198083"><img src="https://api.iconify.design/simple-icons/bilibili.svg?color=%23FB7299" width="40" height="40" alt="哔哩哔哩"><br><b>哔哩哔哩</b><br><sub>UID 1858198083</sub></a> |
+| <a href="https://x.com/edimogg"><img src="https://api.iconify.design/simple-icons/x.svg?color=%23e60012" width="40" height="40" alt="X"><br><b>X</b><br><sub>@edimogg</sub></a> | <a href="https://t.me/WeiXi"><img src="https://api.iconify.design/simple-icons/telegram.svg?color=%2326A5E4" width="40" height="40" alt="Telegram"><br><b>Telegram</b><br><sub>@WeiXi</sub></a> |
+| <img src="https://api.iconify.design/simple-icons/discord.svg?color=%235865F2" width="40" height="40" alt="Discord"><br><b>Discord</b><br><sub>weixi136</sub> | <a href="mailto:liw839271@gmail.com"><img src="https://api.iconify.design/simple-icons/gmail.svg?color=%23EA4335" width="40" height="40" alt="Gmail"><br><b>Gmail</b><br><sub>liw839271@gmail.com</sub></a> |
+
 ## 数据
 
 <div align="center">
